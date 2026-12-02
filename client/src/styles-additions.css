@@ -1,0 +1,46 @@
+/* ===== Paste at the bottom of src/styles.css ===== */
+
+/* Navbar */
+.nav-links{display:flex;align-items:center;gap:26px}
+.nav-link{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:1.25px;font-weight:650;color:#777e75;text-decoration:none;background:none;border:0;padding:0;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.nav-link:hover,.nav-link.active{color:var(--ink)}
+.nav-count{min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--orange);color:#fffaf0;display:inline-grid;place-items:center;font-size:9px}
+.nav-user{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:1.25px;font-weight:650;color:var(--green)}
+.nav-cta{background:var(--green);color:#f4eee1;padding:9px 15px;border-radius:2px}
+.nav-cta:hover,.nav-cta.active{color:#fff}
+
+/* Form pages (login, register, booking) */
+.form-page{max-width:440px;margin:0 auto;padding:64px 0 90px}
+.form-title{font-family:Georgia,serif;font-weight:400;font-size:48px;letter-spacing:-1.5px;margin:0 0 28px}
+.form-card{display:grid;gap:18px}
+.field{display:grid;gap:8px}
+.field>span{font-family:ui-sans-serif,system-ui,sans-serif;font-size:9px;letter-spacing:1.25px;font-weight:650;color:#96988d}
+.field input,.field select{font-family:Georgia,serif;font-size:15px;color:var(--ink);background:#fbfaf5;border:1px solid var(--line);border-radius:2px;padding:12px 13px;outline:none;width:100%}
+.field input:focus,.field select:focus{border-color:var(--green)}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.primary-btn{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;letter-spacing:1.25px;font-weight:650;background:var(--green);color:#f4eee1;border:0;border-radius:2px;padding:15px;cursor:pointer;transition:background .2s}
+.primary-btn:hover:not(:disabled){background:#35503f}
+.primary-btn:disabled{opacity:.6;cursor:wait}
+.form-alt{font-family:Georgia,serif;font-size:14px;color:#85887e;margin:0}
+.form-alt a{color:var(--orange)}
+.form-error,.form-success{font-family:Georgia,serif;font-size:14px;margin:0;padding:12px 14px;border-radius:2px}
+.form-error{color:#9b4c37;background:#f6e4dd;border:1px solid #e3b9ab}
+.form-success{color:#3b5c47;background:#e3eee5;border:1px solid #b8d2bf}
+
+/* Reading list buttons + page */
+.list-btn,.ghost-btn{font-family:ui-sans-serif,system-ui,sans-serif;font-size:9px;letter-spacing:1.2px;font-weight:650;cursor:pointer;border-radius:2px;transition:all .2s}
+.list-btn{margin-top:11px;padding:8px 11px;background:transparent;color:var(--green);border:1px solid var(--green)}
+.list-btn:hover{background:var(--green);color:#f4eee1}
+.list-btn.is-saved{background:var(--green);color:#f4eee1}
+.detail-list-btn{margin:0 0 6px;padding:11px 16px}
+.ghost-btn{background:transparent;color:#777e75;border:1px solid var(--line);padding:9px 13px}
+.ghost-btn:hover{color:var(--ink);border-color:var(--ink)}
+.clear-btn{margin-top:26px}
+.reading-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.reading-item{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.reading-title{font-family:Georgia,serif;font-size:20px;color:var(--ink);text-decoration:none}
+.reading-title:hover{color:var(--orange)}
+.reading-author{font-family:Georgia,serif;font-size:13px;color:#85887e;margin:5px 0 0}
+
+@media(max-width:700px){.nav-links{gap:14px}.nav-user{display:none}}
+@media(max-width:600px){.site-header{height:auto;padding:14px 0;flex-wrap:wrap;gap:12px}.form-title{font-size:38px}}
